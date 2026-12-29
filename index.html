@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <title>Fisch AI</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="mark">🎣</div>
+      <div><h1>Fisch AI</h1><p>Seu guia de Fisch em português</p></div>
+      <span class="status">Protótipo</span>
+    </header>
+    <section class="welcome">
+      <h2>Olá, pescador!</h2>
+      <p>Pergunte sobre varas, peixes, iscas, locais, missões e progressão.</p>
+    </section>
+    <section id="chat" class="chat" aria-live="polite">
+      <article class="message bot">
+        <b>Fisch AI</b>
+        <p>Estou na primeira versão. A interface já está pronta; a conexão com o modelo de IA e uma base atualizada do jogo ainda precisa ser configurada.</p>
+      </article>
+    </section>
+    <form id="ask-form">
+      <label class="sr-only" for="question">Sua pergunta</label>
+      <input id="question" autocomplete="off" placeholder="Pergunte algo sobre Fisch..." maxlength="1000">
+      <button type="submit">Enviar</button>
+    </form>
+    <footer>As informações precisam ser verificadas antes de usar no jogo.</footer>
+  </main>
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+    }
+  </script>
+</body>
+</html>
