@@ -103,6 +103,111 @@
     "max_kg": null,
     "fonte": "https://fisch.wiki/wiki/fishing-rods/",
     "data_verificacao": "2026-12-29"
+  },
+
+  {
+    "nome": "Frog Rod",
+    "descricao": "Custa 12.000 C$. Lure Speed: 60%. Luck: 100%. Control: 0.15. Resilience: 15%. Peso máximo: 650 kg.",
+    "preco": "12.000 C$",
+    "local": "Moosewood",
+    "lure_speed": 60,
+    "luck": 100,
+    "control": 0.15,
+    "resilience": 15,
+    "max_kg": 650,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Wildflower Rod",
+    "descricao": "Custa 7.000 C$. Lure Speed: 70%. Luck: 75%. Control: 0.17. Resilience: 17%. Peso máximo: 700 kg.",
+    "preco": "7.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 70,
+    "luck": 75,
+    "control": 0.17,
+    "resilience": 17,
+    "max_kg": 700,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Nocturnal Rod",
+    "descricao": "Custa 11.000 C$. Lure Speed: 50%. Luck: 70%. Control: 0. Resilience: 0%. Peso máximo: 10.000 kg.",
+    "preco": "11.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 50,
+    "luck": 70,
+    "control": 0,
+    "resilience": 0,
+    "max_kg": 10000,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Aurora Rod",
+    "descricao": "Custa 70.000 C$. Lure Speed: 45%. Luck: 60%. Control: 0.06. Resilience: 16%. Peso máximo: 6.000 kg.",
+    "preco": "70.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 45,
+    "luck": 60,
+    "control": 0.06,
+    "resilience": 16,
+    "max_kg": 6000,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Scurvy Rod",
+    "descricao": "Custa 40.000 C$. Lure Speed: 25%. Luck: 50%. Control: 0. Resilience: 15%. Peso máximo: 2.000 kg.",
+    "preco": "40.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 25,
+    "luck": 50,
+    "control": 0,
+    "resilience": 15,
+    "max_kg": 2000,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Tempest Rod",
+    "descricao": "Custa 500.000 C$. Lure Speed: 90%. Luck: 120%. Control: 0.15. Resilience: 40%. Peso máximo: 80.000 kg.",
+    "preco": "500.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 90,
+    "luck": 120,
+    "control": 0.15,
+    "resilience": 40,
+    "max_kg": 80000,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Abyssal Specter Rod",
+    "descricao": "Custa 850.000 C$. Lure Speed: 60%. Luck: 90%. Control: 0.3. Resilience: 70%. Peso máximo ilimitado.",
+    "preco": "850.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 60,
+    "luck": 90,
+    "control": 0.3,
+    "resilience": 70,
+    "max_kg": null,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Zeus Rod",
+    "descricao": "Custa 500.000 C$. Lure Speed: 85%. Luck: 110%. Control: 0.13. Resilience: 20%. Peso máximo: 250.000 kg.",
+    "preco": "500.000 C$",
+    "local": "Consulte a fonte",
+    "lure_speed": 85,
+    "luck": 110,
+    "control": 0.13,
+    "resilience": 20,
+    "max_kg": 250000,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
   }
 ]
 
