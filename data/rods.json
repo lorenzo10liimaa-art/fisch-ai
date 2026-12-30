@@ -1,1 +1,108 @@
-[]
+
+[
+  {
+    "nome": "Flimsy Rod",
+    "descricao": "Vara inicial gratuita. Lure Speed: 0%. Luck: 0%. Control: 0. Resilience: 0%. Peso máximo: 10.4 kg.",
+    "preco": "Grátis",
+    "local": "Vara inicial",
+    "lure_speed": 0,
+    "luck": 0,
+    "control": 0,
+    "resilience": 0,
+    "max_kg": 10.4,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Training Rod",
+    "descricao": "Custa 300 C$. Lure Speed: 10%. Luck: -70%. Control: 0.2. Resilience: 20%. Peso máximo: 9 kg.",
+    "preco": "300 C$",
+    "local": "Moosewood",
+    "lure_speed": 10,
+    "luck": -70,
+    "control": 0.2,
+    "resilience": 20,
+    "max_kg": 9,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Plastic Rod",
+    "descricao": "Custa 750 C$. Lure Speed: 10%. Luck: 15%. Control: 0. Resilience: 10%. Peso máximo: 100 kg.",
+    "preco": "750 C$",
+    "local": "Moosewood",
+    "lure_speed": 10,
+    "luck": 15,
+    "control": 0,
+    "resilience": 10,
+    "max_kg": 100,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Carbon Rod",
+    "descricao": "Custa 2.000 C$. Lure Speed: 15%. Luck: 25%. Control: 0.05. Resilience: 10%. Peso máximo: 600 kg.",
+    "preco": "2.000 C$",
+    "local": "Moosewood",
+    "lure_speed": 15,
+    "luck": 25,
+    "control": 0.05,
+    "resilience": 10,
+    "max_kg": 600,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Long Rod",
+    "descricao": "Custa 3.000 C$. Lure Speed: 20%. Luck: 80%. Control: -0.1. Resilience: 20%. Peso máximo: 250 kg.",
+    "preco": "3.000 C$",
+    "local": "Moosewood",
+    "lure_speed": 20,
+    "luck": 80,
+    "control": -0.1,
+    "resilience": 20,
+    "max_kg": 250,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Fast Rod",
+    "descricao": "Custa 4.000 C$. Lure Speed: 70%. Luck: 10%. Control: 0.05. Resilience: -5%. Peso máximo: 175 kg.",
+    "preco": "4.000 C$",
+    "local": "Moosewood",
+    "lure_speed": 70,
+    "luck": 10,
+    "control": 0.05,
+    "resilience": -5,
+    "max_kg": 175,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Lucky Rod",
+    "descricao": "Custa 4.500 C$. Lure Speed: 20%. Luck: 177%. Control: 0.07. Resilience: 7%. Peso máximo: 175 kg.",
+    "preco": "4.500 C$",
+    "local": "Moosewood",
+    "lure_speed": 20,
+    "luck": 177,
+    "control": 0.07,
+    "resilience": 7,
+    "max_kg": 175,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  },
+  {
+    "nome": "Friendly Rod",
+    "descricao": "Obtida pela missão de amizade. Lure Speed: 85%. Luck: 105%. Control: 0.05. Resilience: 40%. Peso máximo ilimitado. Habilidade: 10% de chance de capturar um Friend Fish.",
+    "preco": "Missão",
+    "local": "Moosewood",
+    "lure_speed": 85,
+    "luck": 105,
+    "control": 0.05,
+    "resilience": 40,
+    "max_kg": null,
+    "fonte": "https://fisch.wiki/wiki/fishing-rods/",
+    "data_verificacao": "2026-12-29"
+  }
+]
+
